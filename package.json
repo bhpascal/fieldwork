@@ -1,0 +1,22 @@
+{
+  "name": "fieldwork",
+  "version": "0.1.0",
+  "description": "Claude Code plugin for knowledge work — project scaffolding, deliverable tracking, session continuity, and AI fluency patterns. For consulting, research, writing, and more.",
+  "author": {
+    "name": "What Do You Do? LLC",
+    "email": "brian@whatdoyoudo.net"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/bhpascal/fieldwork",
+  "repository": "https://github.com/bhpascal/fieldwork",
+  "keywords": [
+    "consulting",
+    "knowledge-work",
+    "project-management",
+    "session-continuity",
+    "deliverables",
+    "research",
+    "writing",
+    "more-than-code"
+  ]
+}
